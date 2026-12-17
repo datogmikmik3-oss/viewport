@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch the Face Ugh Yess Daddy</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #000000;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+    #info {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    #gameArea {
+      position: relative;
+      width: 90%;
+      max-width: 600px;
+      height: 400px;
+      margin: 0 auto;
+      background: #f3f5f4;
+      border: 3px solid white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    #target {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      background: url("data:image/jpeg;base64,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") center / cover no-repeat;
+      border: 3px solid #980909;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      background: #980909;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #02d650;
+    }
+  </style>
+</head>
+<body>
+  <h1>Catch the Face Sir Andrew Ugh!!</h1>
+  <p>Click mo yan tapos kiss moko habang pumipindot ng 30 seconds!</p>
+  <p>Sir Gada Click mo may plus points dapat ako </p>
+
+  <div id="info">
+    Score: <span id="score">0</span> |
+    Time: <span id="time">30</span> |
+    High Score: <span id="highScore">0</span>
+  </div>
+
+  <div id="gameArea">
+    <div id="target"></div>
+  </div>
+
+  <p id="message" style="font-size: 22px; min-height: 30px;"></p>
+
+  <button id="startBtn">Sige Start Ugh!!</button>
+
+  <script>
+    // Get elements from the page
+    var target = document.getElementById("target");
+    var gameArea = document.getElementById("gameArea");
+    var scoreText = document.getElementById("score");
+    var timeText = document.getElementById("time");
+    var highScoreText = document.getElementById("highScore");
+    var startBtn = document.getElementById("startBtn");
+    var messageText = document.getElementById("message");
+
+    // Game variables
+    var score = 0;
+    var timeLeft = 30;
+    var timer = null;
+    var highScore = localStorage.getItem("highScore") || 0;
+    highScoreText.textContent = highScore;
+
+    // Move the target to a random spot inside the game area
+    function moveTarget() {
+      var maxX = gameArea.clientWidth - target.offsetWidth;
+      var maxY = gameArea.clientHeight - target.offsetHeight;
+      target.style.left = Math.floor(Math.random() * maxX) + "px";
+      target.style.top = Math.floor(Math.random() * maxY) + "px";
+    }
+
+    // Start a new game
+    function startGame() {
+      score = 0;
+      timeLeft = 30;
+      scoreText.textContent = score;
+      timeText.textContent = timeLeft;
+      startBtn.disabled = true;
+      messageText.textContent = "";
+      target.style.display = "block";
+      moveTarget();
+
+      timer = setInterval(function () {
+        timeLeft--;
+        timeText.textContent = timeLeft;
+        if (timeLeft <= 0) {
+          endGame();
+        }
+      }, 1000);
+    }
+
+    // End the game and save the high score
+    function endGame() {
+      clearInterval(timer);
+      target.style.display = "none";
+      startBtn.disabled = false;
+      startBtn.textContent = "Play Again";
+
+      if (score > highScore) {
+        highScore = score;
+        localStorage.setItem("highScore", highScore);
+        highScoreText.textContent = highScore;
+        messageText.style.color = "#22c55e";
+        messageText.textContent = "New high score salubo: " + score + "!";
+      } else {
+        messageText.style.color = "#f87171";
+        messageText.textContent = "Sorry, try again ako try mo?";
+      }
+    }
+
+    // When the target is clicked, add a point and move it
+    target.addEventListener("click", function () {
+      score++;
+      scoreText.textContent = score;
+      moveTarget();
+    });
+
+    startBtn.addEventListener("click", startGame);
+  </script>
+</body>
+</html>
